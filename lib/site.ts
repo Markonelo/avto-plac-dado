@@ -12,7 +12,7 @@ export const SITE = {
   address: "8-mi Septemvri 7, Bitola",
   addressHq: "Ordan Nikolov 64, Bitola",
   hours: "Mon–Fri 10:30–17:00 · Sat 10:30–18:00 · Sun Closed",
-  url: "https://avtoplacdado.com",
+  url: "https://www.avtoplacdado.com", // canonical host — site serves on www (apex 308→www)
   // Social — the client only has Facebook.
   facebook: "https://www.facebook.com/avtoplac.dado.bitola",
 };
