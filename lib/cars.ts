@@ -846,6 +846,31 @@ export const CARS: Car[] = [
       "This 2014 Kia Sportage is powered by a 1.7-litre CRDi diesel engine producing 85 kW / 116 hp, paired with a manual gearbox, and has covered 200,000 km. Finished in black, this spacious and well-built crossover offers SUV comfort with economical diesel running costs, and is presented in excellent condition with Macedonian registration valid until 11.2026. Euro 5 compliant.",
     images: ["/cars/kia-sportage-2014/01.jpg", "/cars/kia-sportage-2014/02.jpg", "/cars/kia-sportage-2014/03.jpg", "/cars/kia-sportage-2014/04.jpg", "/cars/kia-sportage-2014/05.jpg", "/cars/kia-sportage-2014/06.jpg", "/cars/kia-sportage-2014/07.jpg", "/cars/kia-sportage-2014/08.jpg", "/cars/kia-sportage-2014/09.jpg", "/cars/kia-sportage-2014/10.jpg", "/cars/kia-sportage-2014/11.jpg"],
     image: "/cars/kia-sportage-2014/01.jpg",
+  },
+  {
+    id: "nissan-note-2012",
+    adId: "5919128",
+    name: "Nissan Note",
+    make: "Nissan",
+    brandSlug: "nissan",
+    model: "Note",
+    price: 4200,
+    year: 2012,
+    mileage: 190000,
+    fuel: "Petrol",
+    transmission: "Manual",
+    body: "Hatchback",
+    power: "63 kW / 86 hp",
+    hp: 86,
+    color: "White",
+    euro: "Euro 5",
+    registration: "Macedonian, registered until 12.2026",
+    rating: 4.3,
+    features: ["Air conditioning", "Power steering", "ABS", "Electric windows", "Central locking", "Front airbags", "Radio"],
+    description:
+      "This 2012 Nissan Note is powered by a 1.4-litre petrol engine producing 63 kW / 86 hp, paired with a manual gearbox, and has covered 190,000 km. Finished in white, this practical and economical compact MPV offers a roomy, versatile interior, and is presented in excellent condition with Macedonian registration valid until 12.2026. Euro 5 compliant.",
+    images: ["/cars/nissan-note-2012/01.jpg", "/cars/nissan-note-2012/02.jpg", "/cars/nissan-note-2012/03.jpg", "/cars/nissan-note-2012/04.jpg", "/cars/nissan-note-2012/05.jpg", "/cars/nissan-note-2012/06.jpg", "/cars/nissan-note-2012/07.jpg", "/cars/nissan-note-2012/08.jpg", "/cars/nissan-note-2012/09.jpg", "/cars/nissan-note-2012/10.jpg"],
+    image: "/cars/nissan-note-2012/01.jpg",
   }
 ];
 
